@@ -1,0 +1,9 @@
+streamlit==1.32.0
+pandas==2.2.1
+plotly==5.20.0
+requests==2.31.0
+fpdf2==2.7.9
+openmeteo-requests==1.2.0
+requests-cache==1.2.0
+retry-requests==2.0.0
+numpy==1.26.4
